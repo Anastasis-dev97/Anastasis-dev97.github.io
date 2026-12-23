@@ -28,9 +28,12 @@ Linearization of dg-manifolds and Lie ∞-algebroids around singular points and 
 
 [More about my research →]({{ '/research/' | relative_url }})
 </div>
+
 <section class="home-section news" aria-labelledby="news">
- <h2 id="news">News</h2>
- <h3>Together with Leonid Ryvkin, Hai-Chau Nguyen and Sacha Amiel, we are organizing <a href="https://physmath.pages.math.cnrs.fr/events/gdf2027/">XXI Young Researchers Workshop on Geometry, Dynamics and Field Theory</a> taking place in Lyon from 13-15 January 2027.</h3>
+  <h2 id="news">News</h2>
+  <p>Our preprint <a href="https://arxiv.org/abs/2612.34590">The Lie algebra of contact vector fields is centrally closed</a>, joint with Stefan Haller, Bas Janssens, and Cornelia Vizman, is now available on arXiv.</p>
+  <p>I am co-organizing the <a href="https://physmath.pages.math.cnrs.fr/events/gdf2027/">XXI Young Researchers Workshop on Geometry, Dynamics and Field Theory</a> with Leonid Ryvkin, Hai-Chau Nguyen, and Sacha Amiel. The workshop will take place in Lyon on 13–15 January 2027.</p>
+</section>
 
 <section class="home-section biography" aria-labelledby="short-bio">
   <h2 id="short-bio">Short bio</h2>

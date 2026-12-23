@@ -38,7 +38,7 @@ The original full-resolution photograph remains in `DSCF4467.jpg`. The website u
 
 The CV is maintained separately from the other data files. Update the corresponding CV entries when changing education, teaching, or talk information.
 
-The contact email retains its original obfuscated form. The contact-vector-fields paper is explicitly marked **In preparation**.
+The contact email retains its original obfuscated form. Keep preprints and work in preparation in sync between `_pages/research.md` and `_data/cv.yml`.
 
 ## Theme maintenance
 

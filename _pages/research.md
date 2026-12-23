@@ -24,9 +24,16 @@ My PhD thesis, *Infinite-dimensional Lie algebras in differential geometry and m
 ## Publications
 
 <article class="paper-entry" aria-labelledby="paper-contact-fields">
+  <span class="status-label">Preprint · 2026</span>
+  <h3 id="paper-contact-fields">The Lie algebra of contact vector fields is centrally closed</h3>
+  <p class="paper-authors"><strong>Anastasios Fotiadis</strong>, Stefan Haller, Bas Janssens, and Cornelia Vizman</p>
+  <a href="https://arxiv.org/abs/2612.34590">arXiv:2612.34590</a>
+</article>
+
+<article class="paper-entry" aria-labelledby="paper-dg-linearization">
   <span class="status-label">In preparation</span>
-  <h3 id="paper-contact-fields">The Lie algebra of contact vector fields is centrally closed.</h3>
-  <p class="paper-authors">Bas Janssens, Stefan Haller, Cornelia Vizman, and <strong>Anastasios Fotiadis</strong></p>
+  <h3 id="paper-dg-linearization">Linearization of dg-manifolds around dg-submanifolds</h3>
+  <p class="paper-authors">Joint with Karandeep Singh</p>
 </article>
 
 ## Master's theses

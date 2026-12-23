@@ -36,9 +36,11 @@ cv:
     - bullet: Differential and Poisson geometry; singular foliations; Lie groupoids and Lie algebroids; higher structures;
         mathematical physics and infinite-dimensional geometry.
     - bullet: 'Current work: linearization of dg-manifolds and Lie ∞-algebroids around singular points and submanifolds.'
+    Preprints:
+    - bullet: '**Anastasios Fotiadis, Stefan Haller, Bas Janssens, and Cornelia Vizman.** *The Lie algebra of contact vector fields is centrally closed.*
+        [arXiv:2612.34590](https://arxiv.org/abs/2612.34590) (2026).'
     Work in preparation:
-    - bullet: '**Bas Janssens, Stefan Haller, Cornelia Vizman, and Anastasios Fotiadis.** *The Lie algebra of contact
-        vector fields is centrally closed.* In preparation.'
+    - bullet: '*Linearization of dg-manifolds around dg-submanifolds.* Joint with Karandeep Singh.'
     Teaching:
     - bullet: '**Analysis 1 for informaticians** — Université Claude Bernard Lyon 1. Winter semester 2026–2027.
         Travaux dirigés (TD).'
